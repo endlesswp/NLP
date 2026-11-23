@@ -1,0 +1,13 @@
+indikator,nilai
+file_sumber,songs_with_attributes_and_lyrics.csv
+seed_sampling,42
+baris_sumber_dipindai,955320
+sample_rows,5000
+invalid_ids,0
+too_short_or_empty,2
+valid_rows,4998
+unique_track_ids,4998
+duplicate_lyrics,8
+baris_tersisih,2
+baris_berlabel_genre,0
+persen_sampel_lolos,99.96

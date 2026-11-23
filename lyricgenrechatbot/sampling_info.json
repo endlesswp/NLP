@@ -1,0 +1,7 @@
+{
+  "file": "songs_with_attributes_and_lyrics.csv",
+  "rows_scanned": 955320,
+  "sample_rows": 5000,
+  "seed": 42,
+  "dataset_path": "/Users/endlesswp/Documents/archive/songs_with_attributes_and_lyrics.csv"
+}
